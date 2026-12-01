@@ -133,6 +133,9 @@ GameObject:
   - component: {fileID: 29290692}
   - component: {fileID: 29290691}
   - component: {fileID: 29290696}
+  - component: {fileID: 29290699}
+  - component: {fileID: 29290698}
+  - component: {fileID: 29290697}
   m_Layer: 0
   m_Name: Capsule
   m_TagString: Untagged
@@ -284,6 +287,71 @@ MonoBehaviour:
   recoilForce: 4
   recoilDamping: 10
   recoilWhileSneak: 0.4
+--- !u!114 &29290697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29290689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b91d030c7539fdc42a201c35787e6f5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxSanity: 100
+  darkDrain: 2
+  coldDrain: 1.5
+  injuryDrainPerPoint: 0.4
+  torsoExtraDrain: 1.5
+  safeRegen: 0.5
+  blurStart: 0.5
+  minHealChance: 0.4
+  lowSanityInjuryBoost: 1
+--- !u!114 &29290698
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29290689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9347cefe76cb2054e89a5e9cc342ddfa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxWarmth: 100
+  coldThreshold: 50
+  coldDrainPerSecond: 3
+  warmRegenPerSecond: 8
+  naturalRegenPerSecond: 0.5
+  minSpeedMultiplier: 0.7
+  maxStaminaDrainMultiplier: 1.5
+  maxSanityDrainMultiplier: 1.5
+  torsoColdPenalty: 0.5
+--- !u!114 &29290699
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29290689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f1cf89a0d9aa3a4db2d65b024022b8b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHeadHits: 1
+  maxTorsoHits: 2
+  maxArmHits: 3
+  maxLegHits: 3
+  deathTotalPoints: 3
+  legSpeedMultipliers:
+  - 1
+  - 0.75
+  - 0.5
+  - 0.3
+  legHitsToStopRunning: 2
 --- !u!1 &147829125
 GameObject:
   m_ObjectHideFlags: 0
